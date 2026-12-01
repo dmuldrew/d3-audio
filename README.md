@@ -15,12 +15,14 @@ Think of a hospital heart monitor beeping in tempo with a pulse, a car's parking
 
 `d3-audio` brings this power to web data visualization. Just as tools like **D3.js** turn numbers into bar heights, circles, and line graphs on your screen, `d3-audio` translates those same numbers into musical notes, rhythms, volume, and stereo sound—while keeping on-screen animations moving in perfect lockstep with the audio.
 
-> 🌐 **Live Interactive Showcase**: Experience the full suite of **21 interactive sonification applications** running live in your browser at **[https://dmuldrew.github.io/d3-audio/](https://dmuldrew.github.io/d3-audio/)**!
+> 🌐 **Live Interactive Showcase**: Experience the full suite of **21 interactive sonification applications** running live in your browser at **[https://dmuldrew.github.io/d3-audio/](https://dmuldrew.github.io/d3-audio/)**!  
+> 📖 **Origins & Inspiration**: Read the story behind `d3-audio`—from the 2015 Seattle Pronto Bike Stations sonification project and 2016 Halcyon Northwest interview—in **[Origins & Inspiration](ABOUT.md)**.
 
 ---
 
 ## 📑 Table of Contents
 
+- [Origins & Inspiration (`ABOUT.md`)](ABOUT.md)
 - [What is Data Sonification?](#-what-is-data-sonification)
 - [Conceptual Model & Architecture](#-conceptual-model--architecture)
 - [Integration with the D3 Ecosystem & Core Principles](#-integration-with-the-d3-ecosystem--core-principles)
@@ -1259,6 +1261,7 @@ Then visit **http://localhost:3000** in your browser.
 
 ```
 d3-audio/
+├── ABOUT.md                       # Project origins, 2015 Pronto Bike Stations story & interview citation
 ├── index.html                     # Master showcase hub & interactive live preview
 ├── package.json                   # Module metadata & scripts
 ├── Dockerfile                     # Docker container configuration
