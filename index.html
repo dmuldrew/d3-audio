@@ -787,6 +787,7 @@
         <li><a href="#d3-ecosystem">D3 Ecosystem</a></li>
         <li><a href="#principles">Principles</a></li>
         <li><a href="#quickstart">Quickstart</a></li>
+        <li><a href="#origins">Origins &amp; Inspiration</a></li>
         <li>
           <button id="nav-enable-audio-btn" class="btn-enable-audio" style="background: #f59e0b; color: #030712; font-weight: 800; border: none; padding: 0.35rem 0.75rem; border-radius: 6px; cursor: pointer; font-size: 0.8rem; display: inline-flex; align-items: center; gap: 0.35rem; transition: background 0.2s;">🔊 Enable Audio</button>
         </li>
@@ -2314,6 +2315,50 @@ scrubber.scrub(normalizedX); // 0.0 to 1.0</div>
 
   <span class="hl-kw">await</span> tl.<span class="hl-fn">play</span>();
 &lt;/<span class="hl-kw">script</span>&gt;
+      </div>
+    </section>
+
+    <!-- SECTION 7: Origins & Inspiration -->
+    <section class="section-card" id="origins">
+      <h2 class="section-title">
+        <span>📖</span>
+        <span>Origins &amp; Inspiration</span>
+      </h2>
+      <p class="section-desc">
+        <code>d3-audio</code> traces its conceptual roots to <strong>2015</strong>, when <strong>Daniel Muldrew</strong> won the <strong>“Most Creative”</strong> award in Seattle’s <strong>Pronto Cycle Share Data Challenge</strong> by turning the overlooked 871 MB station-status dataset (minute-by-minute docked bike counts) into 24-hour musical compositions for days like Bike to Work Day, MLK Day, and April Fools’ Day.
+      </p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-bottom: 1.5rem;">
+        <div style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 1.25rem;">
+          <h4 style="color: var(--accent); margin-bottom: 0.5rem;">🚲 Minimalist Ensemble Design (“In C”)</h4>
+          <p style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.55;">
+            Inspired by Terry Riley’s minimalist classic <em>“In C”</em>, 7 high-activity downtown Seattle stations were each assigned a consistent instrument timbre and normalized so their midnight bike count began in unison on <strong>middle C</strong>. As bikes moved throughout the day, station pitches shifted along the scale, organically warping the ensemble’s harmonic center.
+          </p>
+        </div>
+
+        <div style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 1.25rem;">
+          <h4 style="color: var(--accent2); margin-bottom: 0.5rem;">🎭 “Setting Up Your Players for Success”</h4>
+          <blockquote style="font-style: italic; color: #fff; font-size: 0.88rem; margin: 0.4rem 0 0.6rem 0; border-left: 3px solid var(--accent2); padding-left: 0.75rem;">
+            “When I compose music it’s like writing a play. The best you can do is set up your players for success. The performer will make it their own within your framework.”
+          </blockquote>
+          <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
+            Shared by a UW emeritus composer at a Kronos Quartet rehearsal, this principle guides <code>d3-audio</code>: design resilient scales, baselines, and timbres so messy, unpredictable real-world data still produces clear, compelling sound.
+          </p>
+        </div>
+      </div>
+
+      <div style="background: rgba(56, 189, 248, 0.06); border: 1px solid rgba(56, 189, 248, 0.22); border-radius: 12px; padding: 1.15rem 1.25rem;">
+        <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); font-weight: 700; margin-bottom: 0.4rem;">Original Source &amp; Citation</div>
+        <p style="font-size: 0.86rem; color: #e2e8f0; line-height: 1.6; margin-bottom: 0.75rem;">
+          Boyd, Katherine. <em>“Using Data to Make Music: The Songs of Seattle’s Pronto Bike Stations.”</em> <strong>Halcyon Northwest</strong> (cross-posted with Open Seattle), March 22, 2016.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.82rem;">
+          <a href="https://web.archive.org/web/20191212053235/http://halcyonnw.com/pronto-bikes-music/" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600; text-decoration: none;">↗ Archived Interview (Wayback Machine)</a>
+          <span style="color: #475569;">•</span>
+          <a href="https://www.youtube.com/playlist?list=PLnYZZJQzKeFDjsYDZztOTM-_jTL7hJkGs" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600; text-decoration: none;">▶ YouTube Playlist</a>
+          <span style="color: #475569;">•</span>
+          <a href="https://github.com/dmuldrew/d3-audio/blob/main/ABOUT.md" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600; text-decoration: none;">📄 Full Origins &amp; References (ABOUT.md)</a>
+        </div>
       </div>
     </section>
 
